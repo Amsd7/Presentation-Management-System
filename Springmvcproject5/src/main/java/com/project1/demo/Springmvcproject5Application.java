@@ -1,0 +1,13 @@
+package com.project1.demo;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class Springmvcproject5Application {
+
+	public static void main(String[] args) {
+		SpringApplication.run(Springmvcproject5Application.class, args);
+	}
+
+}
